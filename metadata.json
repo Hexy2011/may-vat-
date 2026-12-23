@@ -1,0 +1,6 @@
+{
+  "name": "Dự án STEM: Máy Vắt Quần Áo Bằng Dây Kéo",
+  "description": "Trang giới thiệu và mô phỏng vật lí trực quan cho dự án STEM Lớp 10A1: Máy vắt quần áo bằng dây kéo không dùng điện, hỗ trợ người dân vùng cao.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
